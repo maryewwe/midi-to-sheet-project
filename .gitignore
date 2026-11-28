@@ -1,0 +1,35 @@
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+
+# Generated files
+output/*
+!output/.gitkeep
+
+# Personal MIDI files
+input/*
+!input/.gitkeep
+
+# Experimental datasets
+experiments/dataset/*
+!experiments/dataset/.gitkeep
+
+# Experimental results
+experiments/results/*
+!experiments/results/.gitkeep
+
+# Temporary files
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
